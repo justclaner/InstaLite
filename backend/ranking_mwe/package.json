@@ -1,0 +1,13 @@
+{
+  "name": "ranking_mwe",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"test script!\"",
+    "ranking": "mvn -q -e clean compile package; mvn -q -e exec:java -Dexec.mainClass=com.instalite.jokr.MWEClient -Dexec.args='http://ec2-3-235-1-35.compute-1.amazonaws.com:8998 target/livy-mwe-1.0-SNAPSHOT.jar'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}

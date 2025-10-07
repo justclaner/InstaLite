@@ -1,0 +1,14 @@
+{
+  "name": "ranking",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "mvn exec:java -Dexec.mainClass='com.instalite.jokr.App'",
+    "livy": "mvn -e exec:java -Dexec.mainClass='com.instalite.jokr.ComputeRanksLivy'",
+    "adsorption": "mvn -q -e exec:java -Dexec.mainClass=com.instalite.jokr.MWEClient -Dexec.args='http://ec2-18-208-203-76.compute-1.amazonaws.com:8998 target/livy-mwe-1.0-SNAPSHOT.jar'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}

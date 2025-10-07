@@ -1,0 +1,16 @@
+.idea/
+.vscode/
+.vscode-test/
+.dynamodb/
+**/.env
+aws.credentials
+**/node_modules/
+**/target/
+**/classes/
+**/.DS_Store
+**/*.pem
+chroma_db/
+faceModels/
+merged_imdb_data.csv
+chromadb.zip
+backend/api/config.json
